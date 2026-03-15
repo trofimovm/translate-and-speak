@@ -1,0 +1,164 @@
+{
+  "appName": {
+    "message": "Text Translator with Speech",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Translate selected text to any language and optionally read it aloud",
+    "description": "The description of the extension"
+  },
+  "translateTo": {
+    "message": "Translate to $LANGUAGE$ ($SHORTCUT$)",
+    "description": "Context menu item for translation",
+    "placeholders": {
+      "language": { "content": "$1" },
+      "shortcut": { "content": "$2" }
+    }
+  },
+  "translateAndSpeak": {
+    "message": "Translate to $LANGUAGE$ and Speak ($SHORTCUT$)",
+    "description": "Context menu item for translation with speech",
+    "placeholders": {
+      "language": { "content": "$1" },
+      "shortcut": { "content": "$2" }
+    }
+  },
+  "translateText": {
+    "message": "Translate selected text",
+    "description": "Description for the translate command"
+  },
+  "translateAndSpeakText": {
+    "message": "Translate and speak selected text",
+    "description": "Description for the translate and speak command"
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Title for the settings page"
+  },
+  "apiKeysLabel": {
+    "message": "API Keys",
+    "description": "Label for API keys section"
+  },
+  "openaiKeyLabel": {
+    "message": "OpenAI API Key:",
+    "description": "Label for OpenAI API key input"
+  },
+  "anthropicKeyLabel": {
+    "message": "Anthropic API Key:",
+    "description": "Label for Anthropic API key input"
+  },
+  "apiKeyLabel": {
+    "message": "API Key:",
+    "description": "Label for the API key input field"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Enter your API key",
+    "description": "Placeholder for the API key input field"
+  },
+  "openaiKeyNote": {
+    "message": "Required for TTS (text-to-speech) even when using Anthropic",
+    "description": "Note about OpenAI key requirement"
+  },
+  "testButton": {
+    "message": "Test",
+    "description": "Button to test API key"
+  },
+  "apiKeyValid": {
+    "message": "Key is valid!",
+    "description": "API key validation success"
+  },
+  "apiKeyInvalid": {
+    "message": "Invalid: ",
+    "description": "API key validation failure prefix"
+  },
+  "modelLabel": {
+    "message": "Translation Model",
+    "description": "Label for model selection"
+  },
+  "ttsLabel": {
+    "message": "Text-to-Speech (OpenAI)",
+    "description": "Label for TTS settings section"
+  },
+  "ttsModelLabel": {
+    "message": "TTS Model:",
+    "description": "Label for TTS model selection"
+  },
+  "ttsVoiceLabel": {
+    "message": "Voice:",
+    "description": "Label for TTS voice selection"
+  },
+  "languageSection": {
+    "message": "Language",
+    "description": "Language section title"
+  },
+  "targetLanguageLabel": {
+    "message": "Target Language:",
+    "description": "Label for the target language selection"
+  },
+  "saveButton": {
+    "message": "Save",
+    "description": "Text for the save button"
+  },
+  "apiKeyError": {
+    "message": "Please enter an API key",
+    "description": "Error message for empty API key"
+  },
+  "settingsSaved": {
+    "message": "Settings saved successfully",
+    "description": "Success message after saving settings"
+  },
+  "apiKeyNotSet": {
+    "message": "Please set up your API key for the extension to work",
+    "description": "Alert message when API key is not set"
+  },
+  "translating": {
+    "message": "Translating selected text...",
+    "description": "Message shown while translating"
+  },
+  "preparingSpeech": {
+    "message": "Preparing speech...",
+    "description": "Message shown while preparing speech"
+  },
+  "play": {
+    "message": "Play",
+    "description": "Text for the play button"
+  },
+  "pause": {
+    "message": "Pause",
+    "description": "Text for the pause button"
+  },
+  "openSettings": {
+    "message": "Settings",
+    "description": "Text for the open settings button"
+  },
+  "shortcutInfo": {
+    "message": "Select text on a page and use the context menu or keyboard shortcuts for translation and speech.",
+    "description": "Information about how to use the extension"
+  },
+  "error": {
+    "message": "Error: $ERROR$",
+    "description": "Format for error messages",
+    "placeholders": {
+      "error": { "content": "$1" }
+    }
+  },
+  "summarizeText": {
+    "message": "Summarize Text ($SHORTCUT$)",
+    "description": "Context menu item for text summarization",
+    "placeholders": {
+      "shortcut": { "content": "$1" }
+    }
+  },
+  "summarizing": {
+    "message": "Creating summary...",
+    "description": "Message shown while creating summary"
+  },
+  "summaryTitle": {
+    "message": "Summary:",
+    "description": "Title used at the start of generated summaries"
+  },
+  "keyPointsTitle": {
+    "message": "Key points:",
+    "description": "Title used before bullet list in summaries"
+  }
+}

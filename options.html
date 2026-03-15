@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="settings"></title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      background: #f8f9fa;
+      color: #333;
+    }
+    h1 {
+      color: #1a1a1a;
+      font-size: 24px;
+      margin-bottom: 24px;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 12px;
+    }
+    .section {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #555;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group:last-child {
+      margin-bottom: 0;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      font-size: 14px;
+      color: #444;
+    }
+    input[type="text"], input[type="password"], select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d0d0d0;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: border-color 0.2s;
+      background: #fafafa;
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: #4CAF50;
+      background: white;
+    }
+    .api-key-row {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .api-key-row input { flex: 1; }
+    .test-btn {
+      padding: 10px 16px;
+      background: #2196F3;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .test-btn:hover { background: #1976D2; }
+    .test-btn:disabled { background: #aaa; cursor: not-allowed; }
+    .test-result {
+      font-size: 12px;
+      margin-top: 4px;
+      min-height: 18px;
+    }
+    .test-result.ok { color: #2e7d32; }
+    .test-result.fail { color: #c62828; }
+
+    /* Модели — единый список с группировкой по провайдеру */
+    .model-group-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      margin-top: 14px;
+    }
+    .model-group-label:first-child { margin-top: 0; }
+    .model-cards {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .model-card {
+      flex: 1;
+      min-width: 120px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: center;
+    }
+    .model-card:hover {
+      border-color: #90CAF9;
+      background: #f5f9ff;
+    }
+    .model-card.selected {
+      border-color: #4CAF50;
+      background: #e8f5e9;
+    }
+    .model-card .model-name {
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    .model-card .model-desc {
+      font-size: 11px;
+      color: #777;
+    }
+    .model-card .model-price {
+      font-size: 10px;
+      color: #999;
+      margin-top: 4px;
+    }
+
+    .tts-row {
+      display: flex;
+      gap: 12px;
+    }
+    .tts-row .form-group { flex: 1; }
+    button#saveButton {
+      width: 100%;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+      transition: background 0.2s;
+      margin-top: 8px;
+    }
+    button#saveButton:hover { background-color: #43a047; }
+    .status {
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 6px;
+      display: none;
+      font-size: 14px;
+    }
+    .success {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+      border: 1px solid #c8e6c9;
+    }
+    .error {
+      background-color: #fbe9e7;
+      color: #c62828;
+      border: 1px solid #ffcdd2;
+    }
+    .note {
+      font-size: 12px;
+      color: #888;
+      margin-top: 4px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #1a1a2e; color: #e0e0e0; }
+      .section { background: #16213e; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
+      .section-title { color: #aaa; }
+      h1 { color: #e0e0e0; border-bottom-color: #333; }
+      label { color: #ccc; }
+      input, select { background: #0f3460; border-color: #333; color: #e0e0e0; }
+      input:focus, select:focus { background: #1a1a4e; border-color: #4CAF50; }
+      .model-card { border-color: #333; }
+      .model-card:hover { border-color: #5588cc; background: #1a1a4e; }
+      .model-card.selected { border-color: #4CAF50; background: #1b3a1b; }
+      .model-card .model-desc { color: #999; }
+      .model-group-label { color: #777; }
+      .success { background: #1b3a1b; color: #66bb6a; border-color: #2e7d32; }
+      .error { background: #3a1b1b; color: #ef5350; border-color: #c62828; }
+      .note { color: #777; }
+    }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="settings"></h1>
+
+  <!-- API Keys — всегда видны оба -->
+  <div class="section">
+    <div class="section-title" data-i18n="apiKeysLabel">API Keys</div>
+
+    <div class="form-group">
+      <label for="openaiKey" data-i18n="openaiKeyLabel">OpenAI API Key:</label>
+      <div class="api-key-row">
+        <input type="password" id="openaiKey" placeholder="sk-...">
+        <button class="test-btn" id="testOpenai" data-i18n="testButton">Test</button>
+      </div>
+      <div class="test-result" id="openaiTestResult"></div>
+      <div class="note" data-i18n="openaiKeyNote">Required for TTS even when using Anthropic</div>
+    </div>
+
+    <div class="form-group">
+      <label for="anthropicKey" data-i18n="anthropicKeyLabel">Anthropic API Key:</label>
+      <div class="api-key-row">
+        <input type="password" id="anthropicKey" placeholder="sk-ant-...">
+        <button class="test-btn" id="testAnthropic" data-i18n="testButton">Test</button>
+      </div>
+      <div class="test-result" id="anthropicTestResult"></div>
+    </div>
+  </div>
+
+  <!-- Модели — один список, одна выбрана -->
+  <div class="section">
+    <div class="section-title" data-i18n="modelLabel">Translation Model</div>
+    <div id="modelList">
+      <!-- Filled dynamically -->
+    </div>
+  </div>
+
+  <!-- TTS Settings -->
+  <div class="section">
+    <div class="section-title" data-i18n="ttsLabel">Text-to-Speech (OpenAI)</div>
+    <div class="tts-row">
+      <div class="form-group">
+        <label for="ttsModel" data-i18n="ttsModelLabel">TTS Model:</label>
+        <select id="ttsModel">
+          <option value="tts-1-hd">TTS-1 HD (High Quality)</option>
+          <option value="tts-1">TTS-1 (Standard)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="ttsVoice" data-i18n="ttsVoiceLabel">Voice:</label>
+        <select id="ttsVoice">
+          <option value="nova">Nova</option>
+          <option value="alloy">Alloy</option>
+          <option value="echo">Echo</option>
+          <option value="fable">Fable</option>
+          <option value="onyx">Onyx</option>
+          <option value="shimmer">Shimmer</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Language -->
+  <div class="section">
+    <div class="section-title" data-i18n="languageSection">Language</div>
+    <div class="form-group">
+      <label for="targetLanguage" data-i18n="targetLanguageLabel"></label>
+      <select id="targetLanguage">
+        <option value="Russian">Русский (Russian)</option>
+        <option value="English">English</option>
+        <option value="Spanish">Español (Spanish)</option>
+        <option value="German">Deutsch (German)</option>
+        <option value="French">Français (French)</option>
+        <option value="Italian">Italiano (Italian)</option>
+        <option value="Japanese">日本語 (Japanese)</option>
+        <option value="Chinese">中文 (Chinese)</option>
+        <option value="Korean">한국어 (Korean)</option>
+      </select>
+    </div>
+  </div>
+
+  <button id="saveButton" data-i18n="saveButton"></button>
+  <div id="status" class="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>

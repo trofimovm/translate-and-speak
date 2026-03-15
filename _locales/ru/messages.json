@@ -1,0 +1,164 @@
+{
+  "appName": {
+    "message": "Переводчик текста с озвучиванием",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Переводите выделенный текст на любой язык с возможностью озвучивания",
+    "description": "The description of the extension"
+  },
+  "translateTo": {
+    "message": "Перевести на $LANGUAGE$ ($SHORTCUT$)",
+    "description": "Context menu item for translation",
+    "placeholders": {
+      "language": { "content": "$1" },
+      "shortcut": { "content": "$2" }
+    }
+  },
+  "translateAndSpeak": {
+    "message": "Перевести на $LANGUAGE$ и озвучить ($SHORTCUT$)",
+    "description": "Context menu item for translation with speech",
+    "placeholders": {
+      "language": { "content": "$1" },
+      "shortcut": { "content": "$2" }
+    }
+  },
+  "translateText": {
+    "message": "Перевести выделенный текст",
+    "description": "Description for the translate command"
+  },
+  "translateAndSpeakText": {
+    "message": "Перевести и озвучить выделенный текст",
+    "description": "Description for the translate and speak command"
+  },
+  "settings": {
+    "message": "Настройки расширения",
+    "description": "Title for the settings page"
+  },
+  "apiKeysLabel": {
+    "message": "API ключи",
+    "description": "Label for API keys section"
+  },
+  "openaiKeyLabel": {
+    "message": "OpenAI API ключ:",
+    "description": "Label for OpenAI API key input"
+  },
+  "anthropicKeyLabel": {
+    "message": "Anthropic API ключ:",
+    "description": "Label for Anthropic API key input"
+  },
+  "apiKeyLabel": {
+    "message": "API ключ:",
+    "description": "Label for the API key input field"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Введите ваш API ключ",
+    "description": "Placeholder for the API key input field"
+  },
+  "openaiKeyNote": {
+    "message": "Необходим для озвучивания (TTS) даже при использовании Anthropic",
+    "description": "Note about OpenAI key requirement"
+  },
+  "testButton": {
+    "message": "Тест",
+    "description": "Button to test API key"
+  },
+  "apiKeyValid": {
+    "message": "Ключ валиден!",
+    "description": "API key validation success"
+  },
+  "apiKeyInvalid": {
+    "message": "Невалидный: ",
+    "description": "API key validation failure prefix"
+  },
+  "modelLabel": {
+    "message": "Модель перевода",
+    "description": "Label for model selection"
+  },
+  "ttsLabel": {
+    "message": "Озвучивание (OpenAI TTS)",
+    "description": "Label for TTS settings section"
+  },
+  "ttsModelLabel": {
+    "message": "TTS модель:",
+    "description": "Label for TTS model selection"
+  },
+  "ttsVoiceLabel": {
+    "message": "Голос:",
+    "description": "Label for TTS voice selection"
+  },
+  "languageSection": {
+    "message": "Язык",
+    "description": "Language section title"
+  },
+  "targetLanguageLabel": {
+    "message": "Язык перевода:",
+    "description": "Label for the target language selection"
+  },
+  "saveButton": {
+    "message": "Сохранить",
+    "description": "Text for the save button"
+  },
+  "apiKeyError": {
+    "message": "Пожалуйста, введите API ключ",
+    "description": "Error message for empty API key"
+  },
+  "settingsSaved": {
+    "message": "Настройки успешно сохранены",
+    "description": "Success message after saving settings"
+  },
+  "apiKeyNotSet": {
+    "message": "Пожалуйста, настройте API ключ для работы расширения",
+    "description": "Alert message when API key is not set"
+  },
+  "translating": {
+    "message": "Перевожу выделенный текст...",
+    "description": "Message shown while translating"
+  },
+  "preparingSpeech": {
+    "message": "Готовлю озвучивание...",
+    "description": "Message shown while preparing speech"
+  },
+  "play": {
+    "message": "Воспроизвести",
+    "description": "Text for the play button"
+  },
+  "pause": {
+    "message": "Пауза",
+    "description": "Text for the pause button"
+  },
+  "openSettings": {
+    "message": "Настройки",
+    "description": "Text for the open settings button"
+  },
+  "shortcutInfo": {
+    "message": "Выделите текст на странице и используйте контекстное меню или горячие клавиши для перевода и озвучивания текста.",
+    "description": "Information about how to use the extension"
+  },
+  "error": {
+    "message": "Ошибка: $ERROR$",
+    "description": "Format for error messages",
+    "placeholders": {
+      "error": { "content": "$1" }
+    }
+  },
+  "summarizeText": {
+    "message": "Краткий пересказ ($SHORTCUT$)",
+    "description": "Context menu item for text summarization",
+    "placeholders": {
+      "shortcut": { "content": "$1" }
+    }
+  },
+  "summarizing": {
+    "message": "Создаю краткий пересказ...",
+    "description": "Message shown while creating summary"
+  },
+  "summaryTitle": {
+    "message": "Краткий пересказ:",
+    "description": "Title used at the start of generated summaries"
+  },
+  "keyPointsTitle": {
+    "message": "Основные мысли:",
+    "description": "Title used before bullet list in summaries"
+  }
+}

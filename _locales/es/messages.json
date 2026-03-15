@@ -1,0 +1,111 @@
+{
+  "appName": {
+    "message": "Traductor de Texto con Voz",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Traduce el texto seleccionado a cualquier idioma y opcionalmente léelo en voz alta",
+    "description": "The description of the extension"
+  },
+  "translateTo": {
+    "message": "Traducir a $LANGUAGE$ ($SHORTCUT$)",
+    "description": "Context menu item for translation",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateAndSpeak": {
+    "message": "Traducir a $LANGUAGE$ y leer ($SHORTCUT$)",
+    "description": "Context menu item for translation with speech",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateText": {
+    "message": "Traducir texto seleccionado",
+    "description": "Description for the translate command"
+  },
+  "translateAndSpeakText": {
+    "message": "Traducir y leer texto seleccionado",
+    "description": "Description for the translate and speak command"
+  },
+  "settings": {
+    "message": "Configuraciones",
+    "description": "Title for the settings page"
+  },
+  "apiKeyLabel": {
+    "message": "Clave API de OpenAI:",
+    "description": "Label for the API key input field"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Ingrese su clave API de OpenAI",
+    "description": "Placeholder for the API key input field"
+  },
+  "targetLanguageLabel": {
+    "message": "Idioma de destino:",
+    "description": "Label for the target language selection"
+  },
+  "saveButton": {
+    "message": "Guardar",
+    "description": "Text for the save button"
+  },
+  "apiKeyError": {
+    "message": "Por favor, ingrese una clave API",
+    "description": "Error message for empty API key"
+  },
+  "apiKeyFormatError": {
+    "message": "La clave API debe comenzar con 'sk-'",
+    "description": "Error message for incorrect API key format"
+  },
+  "settingsSaved": {
+    "message": "Configuraciones guardadas con éxito",
+    "description": "Success message after saving settings"
+  },
+  "apiKeyNotSet": {
+    "message": "Por favor, configure su clave API de OpenAI para que la extensión funcione",
+    "description": "Alert message when API key is not set"
+  },
+  "translating": {
+    "message": "Traduciendo texto seleccionado...",
+    "description": "Message shown while translating"
+  },
+  "preparingSpeech": {
+    "message": "Preparando voz...",
+    "description": "Message shown while preparing speech"
+  },
+  "play": {
+    "message": "Reproducir",
+    "description": "Text for the play button"
+  },
+  "pause": {
+    "message": "Pausar",
+    "description": "Text for the pause button"
+  },
+  "openSettings": {
+    "message": "Configuración de clave API",
+    "description": "Text for the open settings button"
+  },
+  "shortcutInfo": {
+    "message": "Seleccione texto en una página y use el menú contextual o atajos de teclado para traducción y voz.",
+    "description": "Information about how to use the extension"
+  },
+  "error": {
+    "message": "Error: $ERROR$",
+    "description": "Format for error messages",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "appName": {
+    "message": "음성 기능이 있는 텍스트 번역기",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "선택한 텍스트를 모든 언어로 번역하고 선택적으로 소리내어 읽습니다",
+    "description": "The description of the extension"
+  },
+  "translateTo": {
+    "message": "$LANGUAGE$(으)로 번역 ($SHORTCUT$)",
+    "description": "Context menu item for translation",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateAndSpeak": {
+    "message": "$LANGUAGE$(으)로 번역하고 음성 출력 ($SHORTCUT$)",
+    "description": "Context menu item for translation with speech",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateText": {
+    "message": "선택한 텍스트 번역",
+    "description": "Description for the translate command"
+  },
+  "translateAndSpeakText": {
+    "message": "선택한 텍스트 번역 및 음성 출력",
+    "description": "Description for the translate and speak command"
+  },
+  "settings": {
+    "message": "설정",
+    "description": "Title for the settings page"
+  },
+  "apiKeyLabel": {
+    "message": "OpenAI API 키:",
+    "description": "Label for the API key input field"
+  },
+  "apiKeyPlaceholder": {
+    "message": "OpenAI API 키를 입력하세요",
+    "description": "Placeholder for the API key input field"
+  },
+  "targetLanguageLabel": {
+    "message": "대상 언어:",
+    "description": "Label for the target language selection"
+  },
+  "saveButton": {
+    "message": "저장",
+    "description": "Text for the save button"
+  },
+  "apiKeyError": {
+    "message": "API 키를 입력해주세요",
+    "description": "Error message for empty API key"
+  },
+  "apiKeyFormatError": {
+    "message": "API 키는 'sk-'로 시작해야 합니다",
+    "description": "Error message for incorrect API key format"
+  },
+  "settingsSaved": {
+    "message": "설정이 성공적으로 저장되었습니다",
+    "description": "Success message after saving settings"
+  },
+  "apiKeyNotSet": {
+    "message": "확장 프로그램이 작동하려면 OpenAI API 키를 설정해주세요",
+    "description": "Alert message when API key is not set"
+  },
+  "translating": {
+    "message": "선택한 텍스트 번역 중...",
+    "description": "Message shown while translating"
+  },
+  "preparingSpeech": {
+    "message": "음성 준비 중...",
+    "description": "Message shown while preparing speech"
+  },
+  "play": {
+    "message": "재생",
+    "description": "Text for the play button"
+  },
+  "pause": {
+    "message": "일시정지",
+    "description": "Text for the pause button"
+  },
+  "openSettings": {
+    "message": "API 키 설정",
+    "description": "Text for the open settings button"
+  },
+  "shortcutInfo": {
+    "message": "페이지에서 텍스트를 선택하고 컨텍스트 메뉴 또는 키보드 단축키를 사용하여 번역 및 음성 출력을 수행합니다.",
+    "description": "Information about how to use the extension"
+  },
+  "error": {
+    "message": "오류: $ERROR$",
+    "description": "Format for error messages",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  }
+}

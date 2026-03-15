@@ -1,0 +1,111 @@
+{
+  "appName": {
+    "message": "音声付きテキスト翻訳",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "選択したテキストを任意の言語に翻訳し、オプションで読み上げます",
+    "description": "The description of the extension"
+  },
+  "translateTo": {
+    "message": "$LANGUAGE$に翻訳 ($SHORTCUT$)",
+    "description": "Context menu item for translation",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateAndSpeak": {
+    "message": "$LANGUAGE$に翻訳して読み上げ ($SHORTCUT$)",
+    "description": "Context menu item for translation with speech",
+    "placeholders": {
+      "language": {
+        "content": "$1"
+      },
+      "shortcut": {
+        "content": "$2"
+      }
+    }
+  },
+  "translateText": {
+    "message": "選択したテキストを翻訳",
+    "description": "Description for the translate command"
+  },
+  "translateAndSpeakText": {
+    "message": "選択したテキストを翻訳して読み上げ",
+    "description": "Description for the translate and speak command"
+  },
+  "settings": {
+    "message": "設定",
+    "description": "Title for the settings page"
+  },
+  "apiKeyLabel": {
+    "message": "OpenAI APIキー：",
+    "description": "Label for the API key input field"
+  },
+  "apiKeyPlaceholder": {
+    "message": "OpenAI APIキーを入力してください",
+    "description": "Placeholder for the API key input field"
+  },
+  "targetLanguageLabel": {
+    "message": "翻訳先言語：",
+    "description": "Label for the target language selection"
+  },
+  "saveButton": {
+    "message": "保存",
+    "description": "Text for the save button"
+  },
+  "apiKeyError": {
+    "message": "APIキーを入力してください",
+    "description": "Error message for empty API key"
+  },
+  "apiKeyFormatError": {
+    "message": "APIキーは'sk-'で始まる必要があります",
+    "description": "Error message for incorrect API key format"
+  },
+  "settingsSaved": {
+    "message": "設定が正常に保存されました",
+    "description": "Success message after saving settings"
+  },
+  "apiKeyNotSet": {
+    "message": "拡張機能を使用するにはOpenAI APIキーを設定してください",
+    "description": "Alert message when API key is not set"
+  },
+  "translating": {
+    "message": "選択したテキストを翻訳中...",
+    "description": "Message shown while translating"
+  },
+  "preparingSpeech": {
+    "message": "音声準備中...",
+    "description": "Message shown while preparing speech"
+  },
+  "play": {
+    "message": "再生",
+    "description": "Text for the play button"
+  },
+  "pause": {
+    "message": "一時停止",
+    "description": "Text for the pause button"
+  },
+  "openSettings": {
+    "message": "APIキー設定",
+    "description": "Text for the open settings button"
+  },
+  "shortcutInfo": {
+    "message": "ページ上のテキストを選択し、コンテキストメニューまたはキーボードショートカットを使用して翻訳と音声読み上げを行います。",
+    "description": "Information about how to use the extension"
+  },
+  "error": {
+    "message": "エラー：$ERROR$",
+    "description": "Format for error messages",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  }
+}

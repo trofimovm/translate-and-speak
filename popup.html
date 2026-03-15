@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="appName"></title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    
+    h2 {
+      color: #333;
+      font-size: 18px;
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+    
+    .info {
+      margin-bottom: 15px;
+      line-height: 1.4;
+      font-size: 14px;
+    }
+    
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    
+    button:hover {
+      background-color: #45a049;
+    }
+    
+    .shortcuts {
+      margin-top: 15px;
+      font-size: 13px;
+    }
+    
+    .shortcut-key {
+      background-color: #f1f1f1;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <h2 data-i18n="appName"></h2>
+  
+  <div class="info" data-i18n="shortcutInfo"></div>
+  
+  <button id="openSettings" data-i18n="openSettings"></button>
+  
+  <div class="shortcuts">
+    <p><span class="shortcut-key">⌃+S</span> - <span data-i18n="translateText"></span></p>
+    <p><span class="shortcut-key">⌘+⇧+S</span> - <span data-i18n="translateAndSpeakText"></span></p>
+    <p><span class="shortcut-key">⌃+⌘+S</span> - <span data-i18n="summarizeText"></span></p>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

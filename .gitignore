@@ -1,0 +1,63 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+.history/
+
+# Node / JS deps (на будущее)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Builds / Bundles / Caches
+dist/
+build/
+out/
+coverage/
+.cache/
+.parcel-cache/
+.next/
+storybook-static/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# Chrome Extension artifacts
+*.crx
+*.pem
+*.zip
+web-ext-artifacts/
+chrome-profile/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+*.key
+*.p12
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.swp
+*~
+
+# Tooling metadata
+.claude/
+.cursor/
